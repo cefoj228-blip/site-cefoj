@@ -17,7 +17,7 @@ Slogan officiel : « Vous donner ce que vous méritez ! »
 - LinkedIn (actif) : https://www.linkedin.com/company/cabinet-cefoj/
 - Facebook : pas encore de lien fourni — icône désactivée ("Bientôt") dans le footer, ne pas inventer d'URL.
 - TikTok : pas encore de lien fourni — icône désactivée ("Bientôt") dans le footer, ne pas inventer d'identifiant.
-- Dès que le client fournit ces liens, remplacer les `<span class="pending">` correspondants par des `<a href="...">` dans `cefoj-site.html`.
+- Dès que le client fournit ces liens, remplacer les `<span class="pending">` correspondants par des `<a href="...">` dans `index.html`.
 
 ## Les 9 prestations (ne pas inventer, ne pas reformuler le fond)
 
@@ -36,7 +36,7 @@ Slogan officiel : « Vous donner ce que vous méritez ! »
 - Application mobile du cabinet, **en développement, pas encore de fichier .apk/.exe ni de lien de store**.
 - Objectif prévu : suivi de dossier d'immatriculation, vérification préliminaire de parcelle, prise de RDV, notifications.
 - Sur le site : garder les boutons de téléchargement **désactivés** ("bientôt") tant qu'aucun lien réel n'est fourni. Ne jamais inventer un lien de téléchargement.
-- Dès qu'un lien Play Store / App Store / APK existe, l'indiquer ici et activer les boutons correspondants dans `cefoj-site.html`.
+- Dès qu'un lien Play Store / App Store / APK existe, l'indiquer ici et activer les boutons correspondants dans `index.html`.
 
 ## Identité visuelle (déjà choisie, à respecter)
 
@@ -47,7 +47,7 @@ Slogan officiel : « Vous donner ce que vous méritez ! »
 
 ## État actuel du projet
 
-- `cefoj-site.html` : prototype une-page autonome (HTML/CSS/JS, aucune dépendance de build), généré par Claude sur claude.ai.
+- `index.html` : prototype une-page autonome (HTML/CSS/JS, aucune dépendance de build), généré par Claude sur claude.ai.
 - Structure inspirée (organisation, pas design visuel) du site du Cabinet d'Avocats Ali NEYA (cabinetneya.com) : section Cabinet/Valeurs/Informations légales, Prestations, Actualités (état vide honnête), Contact — au lieu d'un site à une seule longue section.
 - Sections dans l'ordre : Nav (avec menu burger fonctionnel en mobile) → Hero → Cabinet/Mission → Valeurs + carte légale (RCCM, NIF, régime fiscal, CNSS — données réelles issues de la carte CFE du cabinet) → Prestations → TerraCert → Actualités (placeholder "en préparation", pas de faux articles) → Formulaire RDV/devis → Contact → Footer.
 - Informations légales affichées (vérifiées sur la Carte Unique de Création d'Entreprise) : RCCM TG-LFW-01-2022-B12-00876, NIF 1001801003, Régime fiscal réel avec TVA, CNSS 155028, forme juridique SARL, création 2022.
